@@ -2,13 +2,9 @@
 
 A spinning die hit the walls of a moving box **54 times in 12 seconds**. The recovered Python simulation matches all 361 frames of my recorded run, including the impact counts.
 
-## Recorded run
+![A square die bouncing inside a moving box over 12 seconds, with a counter tracking all 54 impacts](media/die-in-a-moving-box.gif)
 
-<video controls muted playsinline src="https://jjeremiahrichard.github.io/-Engineering-Portfolio/assets/die.mp4">
-  <a href="https://jjeremiahrichard.github.io/-Engineering-Portfolio/assets/die.mp4">Play the 12-second recording</a>
-</video>
-
-[Watch the recorded simulation](https://jjeremiahrichard.github.io/-Engineering-Portfolio/projects/die/)
+[Full-resolution MP4](https://jjeremiahrichard.github.io/-Engineering-Portfolio/assets/die.mp4) · [Portfolio case study](https://jjeremiahrichard.github.io/-Engineering-Portfolio/projects/die/)
 
 ## Which version should I run?
 
