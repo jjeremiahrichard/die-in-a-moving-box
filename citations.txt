@@ -1,0 +1,5 @@
+Northwestern ME314 final project · Jeremiah Richard
+
+The original solver references HW5, HW6 and HW7 exercises. Specific cell references remain inline in replay.py. The recorded configuration was recovered from an earlier solver revision and the first frame of the saved animation.
+
+OpenAI Codex assisted with recovery, frame comparison, verification and preparation of the README. NumPy handles the dynamics, Matplotlib plots the angles and Plotly renders the animation.
